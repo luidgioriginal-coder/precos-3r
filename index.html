@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preços 3R</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#0f4c75">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><strong>Preços 3R</strong><nav><button data-t="calc" class="on">Calcular</button><button data-t="hist">Salvos</button><button data-t="cfg">Ajustes</button></nav></header>
+<main>
+<section id="calc">
+ <div class="acoes">
+  <label class="btn">📷 Tirar foto<input type="file" id="foto" accept="image/*" capture="environment"></label>
+  <label class="btn">📄 Abrir arquivo<input type="file" id="arq" accept=".pdf,.xml,image/*,application/pdf,text/xml"></label>
+  <button id="manual" class="btn sec">✏️ Digitar item</button>
+ </div>
+ <p id="status" role="status"></p>
+ <div class="caixa">
+  <div class="campos">
+   <label>Fornecedor de<select id="uf"><option value="SP">São Paulo</option><option value="MG">Minas Gerais</option><option value="OU">Outro estado</option></select></label>
+   <label>Frete por fora (R$ total)<input id="frete" inputmode="decimal" placeholder="0,00"></label>
+   <label>IPI/ST por fora (R$ total)<input id="extra" inputmode="decimal" placeholder="0,00"></label>
+   <label>DIFAL na entrada (%)<input id="difal" inputmode="decimal"></label>
+  </div>
+  <small>Frete e impostos são divididos entre os itens pelo valor de cada um. Só preencha o que ainda não está no preço.</small>
+ </div>
+ <div id="itens"></div>
+ <details id="sobrasBox" hidden><summary></summary><ul id="sobras"></ul></details>
+ <div class="acoes" id="fim" hidden><button id="salvar" class="btn">💾 Salvar preços</button><button id="enviar" class="btn sec">Compartilhar</button><button id="imprimir" class="btn sec">Imprimir / PDF</button><button id="limpar" class="btn sec">Novo pedido</button></div>
+</section>
+<section id="hist" hidden>
+ <input id="busca" type="search" placeholder="Procurar produto">
+ <div id="lista"></div>
+ <div class="acoes"><button id="exportar" class="btn sec">Exportar cópia</button><label class="btn sec">Importar cópia<input type="file" id="importar" accept=".json,application/json"></label></div>
+ <small>Os preços ficam salvos só neste celular. Exporte uma cópia de vez em quando.</small>
+</section>
+<section id="cfg" hidden>
+ <div class="caixa campos">
+  <label>Lucro sobre o custo (%)<input id="margem" inputmode="decimal"></label>
+  <label>Desconto à vista, Pix ou dinheiro (%)<input id="descVista" inputmode="decimal"></label>
+  <label>Desconto no débito (%)<input id="descDebito" inputmode="decimal"></label>
+  <label>DIFAL padrão para Minas (%)<input id="difalMG" inputmode="decimal"></label>
+ </div>
+ <p><small>O preço cheio vale para crédito, cheque e fiado. O DIFAL de 6% é a diferença entre 18% (SP) e 12% (MG): confirme com o contador. Produto com ST e produto importado têm regras diferentes.</small></p>
+</section>
+</main>
+<script src="core.js"></script><script src="app.js"></script>
+</body></html>

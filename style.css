@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font:17px/1.4 system-ui,sans-serif;background:#eef1f4;color:#15202b}
+header{position:sticky;top:0;background:#0f4c75;color:#fff;padding:10px 14px;z-index:2}header strong{font-size:20px}
+nav{display:flex;gap:6px;margin-top:8px}nav button{flex:1;background:transparent;color:#fff;border:1px solid #ffffff66;border-radius:8px;padding:9px;font:inherit}nav .on{background:#fff;color:#0f4c75;font-weight:700}
+main{max-width:720px;margin:auto;padding:14px}[hidden]{display:none!important}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.btn{flex:1 1 140px;text-align:center;background:#0f4c75;color:#fff;border:2px solid #0f4c75;border-radius:10px;padding:14px 10px;font:inherit;font-weight:700;cursor:pointer}
+.btn.sec{background:#fff;color:#0f4c75}.btn input{position:absolute;opacity:0;width:1px;height:1px}
+.caixa,.item{background:#fff;border:1px solid #d5dce3;border-radius:12px;padding:12px;margin:10px 0}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{display:flex;flex-direction:column;justify-content:space-between;gap:3px;font-size:14px}
+label.btn{font-size:17px;justify-content:center}
+input,select{font:inherit;padding:9px;border:1px solid #b9c4cf;border-radius:8px;width:100%;background:#fff;color:inherit;min-width:0}
+input.nome{font-weight:700}.precos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.precos div{background:#e8f4f1;border-radius:8px;padding:8px;text-align:center}.precos b{display:block;font-size:20px;color:#0b6b5d}.precos small{display:block}
+.precos .cheio input{font-size:20px;font-weight:700;color:#0b6b5d;text-align:center;padding:2px}
+.aviso{background:#fdf0d0;color:#6e4600;border-radius:8px;padding:8px;margin-top:8px;font-size:14px}
+.linha{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}.linha button{border:0;background:none;color:#a12622;font:inherit;padding:8px}
+.chk{flex-direction:row;align-items:center;gap:8px}.chk input{width:22px;height:22px}small{color:#56646f}#status{font-weight:700;color:#0f4c75}
+@media print{header,.acoes,.caixa,details,#status{display:none}body{background:#fff;font-size:12px}.item{break-inside:avoid}.item .campos,.linha,.aviso,.item small{display:none}}

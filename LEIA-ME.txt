@@ -1,0 +1,13 @@
+PREÇOS 3R - como colocar no celular
+
+1. No computador, crie uma conta grátis em github.com (é sua, o seu tio não precisa).
+2. Crie um repositório público, por exemplo "precos-3r".
+3. Em "Add file > Upload files", arraste TUDO que está dentro desta pasta, inclusive a pasta lib. Confirme em "Commit changes".
+4. Em Settings > Pages, escolha "Deploy from a branch", branch "main", pasta "/ (root)" e salve.
+5. Espere alguns minutos. O endereço será https://SEU-USUARIO.github.io/precos-3r/
+6. No Android do seu tio, abra o endereço no Chrome, toque nos três pontos e em "Adicionar à tela inicial" (ou "Instalar app").
+7. Na primeira vez, deixe aberto com internet por um minuto, para baixar o leitor de fotos.
+
+Os preços ficam só no celular. Use "Salvos > Exportar cópia" para guardar ou passar para outro aparelho.
+O repositório público mostra o código do aplicativo, não os pedidos nem os preços salvos.
+Não apague os dados do Chrome sem exportar uma cópia antes.
